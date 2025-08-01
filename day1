@@ -1,0 +1,235 @@
+
+
+// import java.util.*;
+// // now i can do anything in this java lets start
+// //Create a class Car with fields brand and year. Create an object and print its details.
+
+// class caar{
+//    String brand ;
+//    int  year ;
+//    caar (String brand ,int year){
+//        this.brand = brand;
+//        this.year = year;
+
+//    }
+//    public void detail(){
+//        System.out.println("brand of the car is  " + brand + " year of the car is "+year);
+//    }
+// }
+// public class jk {
+//    public static void main(String[] args) {
+//        Scanner s = new Scanner(System.in);
+//        System.out.println("enter the brand of the car");
+//       String brand = s.nextLine();
+//        System.out.println("enter the year of the car ");
+//        int year =s.nextInt();
+//        caar c = new caar(brand,year);
+// //        caar c = new caar("maruti",1999);
+//        c.detail();
+//   s.close();
+
+//    }
+// }
+
+
+// Create a Student class with fields name and marks, and display them using a method.
+// import java.util.Scanner;
+// class student {
+//    String name ;
+//    int marks ;
+//    student(String name, int marks){
+//        this.name = name;
+//        this.marks =  marks;
+//    }
+//    public void print(){
+//        System.out.println(name+" you got "+ marks +" marks ");
+//    }
+// }
+//  public class jk {
+//      public static void main(String[] args) {
+//          Scanner s = new Scanner (System.in);
+//          System.out.println("enter student name ");
+//          String name = s.nextLine();
+//          System.out.println("enter marks of student");
+//          int marks = s.nextInt();
+//          student ss = new student (name,marks);
+
+// //          student ss = new student("saru",90);
+//          ss.print();
+//      }
+//  }
+
+// Create a BankAccount class with deposit and withdraw methods and show the balance after multiple operations.
+// import java.util.Scanner;
+// class bankaccount {
+//    int current_balance;
+
+//    public int deposit(int current_balance) {
+//        Scanner s = new Scanner(System.in);
+//        int depositee;
+//        System.out.println("enter the amount you want to deposite");
+//        depositee = s.nextInt();
+//        System.out.println("your deposite of rupees " + depositee + " is sucessfull");
+//        current_balance = current_balance + depositee;
+//        System.out.println("your current balance is " + current_balance);
+//        return depositee;
+//    }
+
+//    public int withdraw(int current_balance) {
+//        Scanner s = new Scanner(System.in);
+//        int withdrawl;
+//        System.out.println("enter the amount you want to withdrawl");
+//        withdrawl = s.nextInt();
+//        System.out.println("your withdrawl of rupees " + withdrawl + " is sucessfull");
+//        current_balance = current_balance - withdrawl;
+//        System.out.println("your current balance is " + current_balance);
+//        return withdrawl;
+//    }
+// }
+
+// public class jk{
+//    public static void main(String[] args) {
+//        bankaccount b = new bankaccount();
+
+
+//        Scanner s = new Scanner(System.in);
+
+
+//        while (true) {
+//            System.out.println("\n--- BANK MENU ---");
+//            System.out.println("1. Deposit");
+//            System.out.println("2. Withdraw");
+//            System.out.println("3. Exit");
+//            System.out.print("Enter your choice: ");
+//            int choice = s.nextInt();
+
+//            switch (choice) {
+//                case 1:
+//                    System.out.print("Enter deposit amount: ");
+//                    int dep = s.nextInt();
+//                    b.deposit(dep);
+//                    break;
+//                case 2:
+//                    System.out.print("Enter withdrawal amount: ");
+//                    int wd = s.nextInt();
+//                    b.withdraw(wd);
+//                    break;
+//                case 3:
+//                    System.out.println("Thank you for using our bank!");
+//                    System.exit(0);
+//                default:
+//                    System.out.println("Invalid choice! Try again.");
+//            }
+//        }
+
+
+//    }
+// }
+
+
+// import java.util.Scanner;
+
+// class BankAccount {
+//    int current_balance;
+
+//    // Deposit method
+//    public void deposit(int amount) {
+//        current_balance += amount;
+//        System.out.println("Your deposit of Rs " + amount + " is successful.");
+//        System.out.println("Your current balance is Rs " + current_balance);
+//    }
+
+//    // Withdraw method
+//    public void withdraw(int amount) {
+//        if (amount <= current_balance) {
+//            current_balance -= amount;
+//            System.out.println("Your withdrawal of Rs " + amount + " is successful.");
+//        } else {
+//            System.out.println("Insufficient balance! Transaction failed.");
+//        }
+//        System.out.println("Your current balance is Rs " + current_balance);
+//    }
+// }
+
+// public class jk {
+//    public static void main(String[] args) {
+//        BankAccount b = new BankAccount();
+//        Scanner s = new Scanner(System.in);
+
+//        while (true) {
+//            System.out.println("\n--- BANK MENU ---");
+//            System.out.println("1. Deposit");
+//            System.out.println("2. Withdraw");
+//            System.out.println("3. Exit");
+//            System.out.print("Enter your choice: ");
+//            int choice = s.nextInt();
+
+//            switch (choice) {
+//                case 1:
+//                    System.out.print("Enter deposit amount: ");
+//                    int dep = s.nextInt();
+//                    b.deposit(dep); // Only called once
+//                    break;
+//                case 2:
+//                    System.out.print("Enter withdrawal amount: ");
+//                    int wd = s.nextInt();
+//                    b.withdraw(wd); // Only called once
+//                    break;
+//                case 3:
+//                    System.out.println("Thank you for using our bank!");
+//                    System.exit(0);
+//                default:
+//                    System.out.println("Invalid choice! Try again.");
+//            }
+//        }
+//    }
+// }
+
+
+// type casting in java
+
+
+// public class jk{
+//    public static void main(String[] args) {
+//        // simple java type casting
+//        // upcasting widening conversion it will done automatically
+//        int n = 10;
+//        float f = n;
+//        System.out.println(n+" "+f);
+
+//        // downcasting narrow conversion manually
+
+
+//        double d1 = 20.99;
+//        int mm = (int) d1;
+//        System.out.println(d1+" "+mm);
+
+//    }
+// }
+
+
+//     in oops we use in class & object
+
+//    class run{
+//        public void run1(){
+//            System.out.println("i am runner 1");
+//        }
+// }
+// class ruun extends run{
+//        public void run2(){
+//            System.out.println("i am runner 2");
+//    }
+
+// }
+
+// public class jk{
+//    public static void main(String[] args) {
+
+//        run obj = new ruun();
+//        obj.run1();
+// //       ruun obj1 = (ruun) new run();
+// //       obj1.run2();   i am trying to do narrow conversion or downcasting  this  is giving run time error
+//        ruun obj1 =  (ruun) obj;
+//        obj1.run2();
+//    }
+// }
